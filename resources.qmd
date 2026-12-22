@@ -233,6 +233,7 @@ Here are a few playlists most of which are contributions by Jemar and Sandy Caba
 - [World Quant](https://www.worldquant.com/) - Provides resources for quantitative analysis.
 - [Real World Data Science Use Cases](https://realworlddatascience.net/) - A showcase for data science in action
 - [SeattleDataGuy’s Newsletter](https://seattledataguy.substack.com/) - Learn About End-To-End Data Flows (Data Engineering, MLOps, and Data Science)
+- [Anriku Patterns (Atom feed)](https://anriku.com/en/patterns/feed.xml) - Full-text engineering notes on publishing related BigQuery tables together and detecting partial data loads.
 - [Git Expert in 4 Hours](https://www.udemy.com/course/git-expert-4-hours/) - A concise course to become proficient in Git.
 - [Azure Storage Blog](https://azure.microsoft.com/en-us/blog/category/storage/) - Updates and articles on Azure storage solutions.
 - [Databricks Free Training](https://docs.databricks.com/en/getting-started/free-training.html) - Free training resources for learning Databricks Unified Analytics Platform.
