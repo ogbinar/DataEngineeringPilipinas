@@ -46,6 +46,7 @@ description: |
 - [DPWH Infrastructure Projects](https://www.dpwh.gov.ph/dpwh/projects/infrastructure) - Database of Department of Public Works and Highways projects.
 - [BetterGov Flood Control Projects](https://bettergov.ph/flood-control-projects/table) - Tracking of flood control initiatives.
 - [Google Trends - Flood Control Project (PH)](https://trends.google.com/trends/explore?geo=PH&q=flood%20control%20project&hl=en) - Public search interest on flood control.
+- [DPWH contract awards per person](https://dataviz.ph/data/dpwh_spend_per_capita.json) - Annual PhilGEPS awards for DPWH by province and Metro Manila, divided by 2020 census population, from 2014 to 2024. [Method](https://dataviz.ph/methodology).
 
 ## Public Health Data
 - [COVID Data via DOH Data Drop](https://drive.google.com/drive/folders/1ZPPcVU4M7T-dtRyUceb0pMAd8ickYf8o) - Official Department of Health repository for COVID-19 data.
