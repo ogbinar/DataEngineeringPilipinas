@@ -39,6 +39,7 @@ description: |
 - [HackerRank SQL Challenges](https://www.hackerrank.com/domains/sql/) - Test your mettle against others in coding challenges that push your SQL boundaries. Suitable for Intermediate-Advanced learners.
 - [Codewars SQL Kata](https://www.codewars.com/collections/sql) - Hone your understanding with kata-style SQL exercises, practicing diverse concepts.
 - [SQLZoo](https://sqlzoo.net/) - Practice with a wide range of exercises at different difficulty levels, mastering SQL fundamentals.
+- [OnlineCompiler.io SQL Practice](https://onlinecompiler.io/sql-practice) - 82 exercises from SELECT to joins and triggers, run in the browser on ready-made tables and checked against hidden rows, with no sign-in.
 
 ## Spreadsheets for Data Analysis
 
